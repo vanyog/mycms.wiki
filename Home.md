@@ -8,4 +8,6 @@ MyCMS е система за управление на съдържанието 
 
 За изтегляне на системата:
 <pre>git clone https://github.com/vanyog/mycms xxx</pre>
-където xxx е името на директорията, в която искате да се запишат файловете на системата. 
+където xxx е името на директорията, в която искате да се запишат файловете на системата.
+
+За повече информация прегледайте файловете [README-bg.txt](https://github.com/vanyog/mycms/blob/master/README-bg.txt) и [USAGE.txt](https://github.com/vanyog/mycms/blob/master/USAGE.txt).
