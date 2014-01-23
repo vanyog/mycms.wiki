@@ -1,4 +1,4 @@
-<h1 class="instapaper_title">Начална страница</h1>
+<h1>Начална страница</h1>
 
 Welcome to the mycms wiki!
 
