@@ -1,3 +1,5 @@
+<h1 class="instapaper_title">Начална страница</h1>
+
 Welcome to the mycms wiki!
 
 Добре дошли в MyCMS уики!
