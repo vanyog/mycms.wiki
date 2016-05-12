@@ -10,7 +10,7 @@ MyCMS е система за управление на съдържанието 
 
 Всички въпроси, на които не намирате отговори в публикуваните интернет страници и документи, задавайте през [страницата за въпроси](https://github.com/vanyog/mycms/issues).
 
-**За повече информация** прегледайте файловете [README-bg.txt](http://vanyog.com/_new/index.php?pid=6) и [USAGE.txt](http://vanyog.com/_new/index.php?pid=91).
+**За повече информация** прегледайте файловете [README-bg.txt](http://vanyog.com/_new/index.php?pid=6) - общо описание на системата и [USAGE.txt](http://vanyog.com/_new/index.php?pid=91) - указания за ползване.
 
 **За изтегляне на системата:**
 
