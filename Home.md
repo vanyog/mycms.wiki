@@ -6,7 +6,7 @@ Welcome to the mycms wiki!
 
 MyCMS е система за управление на съдържанието на сайт, написана на PHP, и разпространявана под [GNU GPL-v3.0](https://github.com/vanyog/mycms/blob/master/gpl-3.0.txt) 
 
-Съобщения за тези система бяха публикувани [тук](http://vanyog.com/_new/index.php?pid=3).
+Първото съобщение за саздаването на тези система беше публикувано [тук](http://vanyog.com/_new/index.php?pid=3).
 
 Всички въпроси, на които не намирате отговори в публикуваните интернет страници и документи, задавайте през [страницата за въпроси](https://github.com/vanyog/mycms/issues).
 
