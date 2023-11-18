@@ -4,7 +4,7 @@ Welcome to the VanyoG CMS wiki!
 
 Добре дошли в уики страниците на VanyoG CMS!
 
-VanyoG CMS е нова вепсия на система за управление на съдържанието на сайт, наричана преди MyCMS. Системата е написана на PHP, и разпространявана под [GNU GPL-v3.0](https://github.com/vanyog/mycms/blob/master/gpl-3.0.txt) 
+VanyoG CMS е нова версия на система за управление на съдържанието на сайт, наричана преди MyCMS. Системата е написана на PHP, и разпространявана под [GNU GPL-v3.0](https://github.com/vanyog/mycms/blob/master/gpl-3.0.txt) 
 
 Първото съобщение за саздаването на тези система беше публикувано през декември 2010 г. [тук](http://vanyog.com/_new/index.php?pid=3).
 
