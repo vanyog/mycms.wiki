@@ -14,11 +14,11 @@ VanyoG CMS е нова версия на система за управлени�
 
 ## За изтегляне на системата:
 
-_Първи начин_
+### В .zip файл
 
 Съдържанието на хранилището в един zip файл се изтегля от адрес https://github.com/vanyog/mycms/archive/refs/heads/master.zip.
 
-_Втори начин_
+### С Git
 
 Чрез директно сваляне от хранилището с Git. (За повече информация относно Git, вижте <a href="http://sci.vanyog.com/index.php?pid=373" target="_blank">Използване на Git</a>.)
 
