@@ -17,7 +17,7 @@
 close\
 <u>Admin path</u>\
 Open to edit\
-Page Edit mode\
+Edit mode\
 Page New\
 Page From H\
 Page Crrect H\
